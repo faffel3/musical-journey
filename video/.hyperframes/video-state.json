@@ -1,0 +1,397 @@
+{
+  "version": 1,
+  "historyId": "0baa73da-3f41-4c73-adf9-5582a092a304",
+  "currentRevision": "9a94c2a8-8e54-49b3-b17d-b6d59bc9d648",
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb",
+      "content": "/root/.cache/hyperframes/history/0baa73da-3f41-4c73-adf9-5582a092a304/blobs/72/729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb"
+    },
+    "CLAUDE.md": {
+      "hash": "729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb",
+      "content": "/root/.cache/hyperframes/history/0baa73da-3f41-4c73-adf9-5582a092a304/blobs/72/729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb"
+    },
+    "compositions/title.html": {
+      "hash": "25a84eac9e524531738bc3dad71e4a48d7c78270b3d3743f2dee1023c3a61139",
+      "content": "/root/.cache/hyperframes/history/0baa73da-3f41-4c73-adf9-5582a092a304/blobs/25/25a84eac9e524531738bc3dad71e4a48d7c78270b3d3743f2dee1023c3a61139"
+    },
+    "compositions/waves.html": {
+      "hash": "63073f91a3b55c0571b7fe2ce169590e714e860aca7929f2d4d48cd71d77c163",
+      "content": "/root/.cache/hyperframes/history/0baa73da-3f41-4c73-adf9-5582a092a304/blobs/63/63073f91a3b55c0571b7fe2ce169590e714e860aca7929f2d4d48cd71d77c163"
+    },
+    "hyperframes.json": {
+      "hash": "53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50",
+      "content": "/root/.cache/hyperframes/history/0baa73da-3f41-4c73-adf9-5582a092a304/blobs/53/53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50"
+    },
+    "index.html": {
+      "hash": "6260102b842d266df07b6f3f0762b87c1729f236d8003c3b4dcd4b8fb92e7b99",
+      "content": "/root/.cache/hyperframes/history/0baa73da-3f41-4c73-adf9-5582a092a304/blobs/62/6260102b842d266df07b6f3f0762b87c1729f236d8003c3b4dcd4b8fb92e7b99"
+    },
+    "meta.json": {
+      "hash": "3d96e6bba948320a2824f0453d99ce14c00327d51825195e36b2132fc5114c3c",
+      "content": "/root/.cache/hyperframes/history/0baa73da-3f41-4c73-adf9-5582a092a304/blobs/3d/3d96e6bba948320a2824f0453d99ce14c00327d51825195e36b2132fc5114c3c"
+    },
+    "package.json": {
+      "hash": "d2a6b4560534c34d3eced694526b79b43854469528e81ee7bf23752ce08c2507",
+      "content": "/root/.cache/hyperframes/history/0baa73da-3f41-4c73-adf9-5582a092a304/blobs/d2/d2a6b4560534c34d3eced694526b79b43854469528e81ee7bf23752ce08c2507"
+    }
+  },
+  "revisions": {
+    "ac99d3f3-4a04-4dc9-982b-661591f69a03": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795907331181,
+      "endedAt": 1795907331182,
+      "files": {
+        "compositions/waves.html": {
+          "before": "/root/.cache/hyperframes/history/0baa73da-3f41-4c73-adf9-5582a092a304/blobs/5b/5b4f23a91fbeb6d209391939c0018bd9f6dbaa99e99d9517ae2df08d54469ef1",
+          "after": "/root/.cache/hyperframes/history/0baa73da-3f41-4c73-adf9-5582a092a304/blobs/75/75b0cc7bb0ccbe42e1003a6416527e570588e709efc3395e32a1fadcc95e0833"
+        }
+      }
+    },
+    "9a94c2a8-8e54-49b3-b17d-b6d59bc9d648": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795907350854,
+      "endedAt": 1795907350855,
+      "files": {
+        "compositions/waves.html": {
+          "before": "/root/.cache/hyperframes/history/0baa73da-3f41-4c73-adf9-5582a092a304/blobs/75/75b0cc7bb0ccbe42e1003a6416527e570588e709efc3395e32a1fadcc95e0833",
+          "after": "/root/.cache/hyperframes/history/0baa73da-3f41-4c73-adf9-5582a092a304/blobs/63/63073f91a3b55c0571b7fe2ce169590e714e860aca7929f2d4d48cd71d77c163"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": {
+      "revision": "9a94c2a8-8e54-49b3-b17d-b6d59bc9d648",
+      "id": "1a09138a-2078-496b-bbec-0b5ca90a0d3e"
+    },
+    "revisions": {
+      "ac99d3f3-4a04-4dc9-982b-661591f69a03": [
+        {
+          "id": "14f4bc07-b9ef-4fd1-9c99-8e687a034f51",
+          "scope": "project",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1795907333534,
+          "contentHash": "1c7cd7ebc66c18557b08251989c7191f7aee049b750bde5952dfdd0efb5a3e56",
+          "revision": "ac99d3f3-4a04-4dc9-982b-661591f69a03",
+          "inputFingerprint": "372e861868b259b402ae8cd16050ea9e54773ed30fb4c97eab0a2cd83738b852",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "c8fa5a3c-b61f-4ad8-90b0-4c599736fda4"
+        }
+      ],
+      "9a94c2a8-8e54-49b3-b17d-b6d59bc9d648": [
+        {
+          "id": "1a09138a-2078-496b-bbec-0b5ca90a0d3e",
+          "scope": "project",
+          "report": "/home/user/musical-journey/video/.hyperframes/artifacts/checks/1a09138a-2078-496b-bbec-0b5ca90a0d3e.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1795907353059,
+          "contentHash": "c886416eb52bb44542ff688d0331ba8faf56ab4d498ace5c46692298454b2b76",
+          "revision": "9a94c2a8-8e54-49b3-b17d-b6d59bc9d648",
+          "inputFingerprint": "c210a400eb935982fc5097afed7c44c6b15bd50301659c9ffbef1eb8ff62d61d",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": [
+      {
+        "id": "dc96df88-0fdc-42b3-9dd7-7e892a9b6176",
+        "scope": "project",
+        "report": "/home/user/musical-journey/video/.hyperframes/artifacts/checks/dc96df88-0fdc-42b3-9dd7-7e892a9b6176.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1795907320104,
+        "contentHash": "0997c564cfbcdf94a07c2d35c7f1a52c6ed6345fd101217fd7e2d0fa2b65bc36",
+        "revision": null,
+        "inputFingerprint": "08e2bcc40557c00c8e484992afd35e64da751701b94625e712555b5e1c8080b9",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": {
+      "revision": "9a94c2a8-8e54-49b3-b17d-b6d59bc9d648",
+      "id": "d5829489-8455-4d70-840d-564e9d45e912-8"
+    },
+    "revisions": {
+      "ac99d3f3-4a04-4dc9-982b-661591f69a03": [],
+      "9a94c2a8-8e54-49b3-b17d-b6d59bc9d648": [
+        {
+          "scope": "full",
+          "id": "d5829489-8455-4d70-840d-564e9d45e912-0",
+          "image": "/home/user/musical-journey/video/.hyperframes/artifacts/snapshots/dadd9774-c470-498c-afe8-2a8568f04b90/frame-00-at-0s.png",
+          "time": 0,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795907356837,
+          "contentHash": "58f0097c4fa445c6314438ff39b2519b363b654ddeff36ff3d2b9d692acc3221",
+          "revision": "9a94c2a8-8e54-49b3-b17d-b6d59bc9d648",
+          "inputFingerprint": "c210a400eb935982fc5097afed7c44c6b15bd50301659c9ffbef1eb8ff62d61d",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "d5829489-8455-4d70-840d-564e9d45e912-1",
+          "image": "/home/user/musical-journey/video/.hyperframes/artifacts/snapshots/dadd9774-c470-498c-afe8-2a8568f04b90/frame-01-at-1.25s.png",
+          "time": 1.25,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795907356837,
+          "contentHash": "b560f88dbddc25a1a1077fb5f6a4bbc3da88ffb43edd125f5a0d7ead05124c95",
+          "revision": "9a94c2a8-8e54-49b3-b17d-b6d59bc9d648",
+          "inputFingerprint": "c210a400eb935982fc5097afed7c44c6b15bd50301659c9ffbef1eb8ff62d61d",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "d5829489-8455-4d70-840d-564e9d45e912-2",
+          "image": "/home/user/musical-journey/video/.hyperframes/artifacts/snapshots/dadd9774-c470-498c-afe8-2a8568f04b90/frame-02-at-2.6s.png",
+          "time": 2.6,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795907356837,
+          "contentHash": "5d43636f24b15317841fc117dc3a04fe73fdb5b02a071a5e5a4e984bba71acb5",
+          "revision": "9a94c2a8-8e54-49b3-b17d-b6d59bc9d648",
+          "inputFingerprint": "c210a400eb935982fc5097afed7c44c6b15bd50301659c9ffbef1eb8ff62d61d",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "d5829489-8455-4d70-840d-564e9d45e912-3",
+          "image": "/home/user/musical-journey/video/.hyperframes/artifacts/snapshots/dadd9774-c470-498c-afe8-2a8568f04b90/frame-03-at-3.6s.png",
+          "time": 3.6,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795907356837,
+          "contentHash": "09cc82765d3febd00eb80cbb46e021764115a35484512f1e22c3b1a969fbc209",
+          "revision": "9a94c2a8-8e54-49b3-b17d-b6d59bc9d648",
+          "inputFingerprint": "c210a400eb935982fc5097afed7c44c6b15bd50301659c9ffbef1eb8ff62d61d",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "d5829489-8455-4d70-840d-564e9d45e912-4",
+          "image": "/home/user/musical-journey/video/.hyperframes/artifacts/snapshots/dadd9774-c470-498c-afe8-2a8568f04b90/frame-04-at-4.6s.png",
+          "time": 4.6,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795907356837,
+          "contentHash": "628d31626ec4ca7a9209bf1be6337309dabd00cc2bdd00a8398d9dce430be221",
+          "revision": "9a94c2a8-8e54-49b3-b17d-b6d59bc9d648",
+          "inputFingerprint": "c210a400eb935982fc5097afed7c44c6b15bd50301659c9ffbef1eb8ff62d61d",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "d5829489-8455-4d70-840d-564e9d45e912-5",
+          "image": "/home/user/musical-journey/video/.hyperframes/artifacts/snapshots/dadd9774-c470-498c-afe8-2a8568f04b90/frame-05-at-5.6s.png",
+          "time": 5.6,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795907356837,
+          "contentHash": "4ada835611327ae54c99cd21ca320d1c6b088c4ade385afc79edb7443b1043a0",
+          "revision": "9a94c2a8-8e54-49b3-b17d-b6d59bc9d648",
+          "inputFingerprint": "c210a400eb935982fc5097afed7c44c6b15bd50301659c9ffbef1eb8ff62d61d",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "d5829489-8455-4d70-840d-564e9d45e912-6",
+          "image": "/home/user/musical-journey/video/.hyperframes/artifacts/snapshots/dadd9774-c470-498c-afe8-2a8568f04b90/frame-06-at-6.6s.png",
+          "time": 6.6,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795907356837,
+          "contentHash": "46bea67144d3ad740076fa750acf1c67fa0cda8aea51e9c1128c7472cea36fa3",
+          "revision": "9a94c2a8-8e54-49b3-b17d-b6d59bc9d648",
+          "inputFingerprint": "c210a400eb935982fc5097afed7c44c6b15bd50301659c9ffbef1eb8ff62d61d",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "d5829489-8455-4d70-840d-564e9d45e912-7",
+          "image": "/home/user/musical-journey/video/.hyperframes/artifacts/snapshots/dadd9774-c470-498c-afe8-2a8568f04b90/frame-07-at-9.5s.png",
+          "time": 9.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795907356837,
+          "contentHash": "82512cdc1222f83e5a97731daf8269418450be6faaef0b2148707dea2ab39072",
+          "revision": "9a94c2a8-8e54-49b3-b17d-b6d59bc9d648",
+          "inputFingerprint": "c210a400eb935982fc5097afed7c44c6b15bd50301659c9ffbef1eb8ff62d61d",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "d5829489-8455-4d70-840d-564e9d45e912-8",
+          "image": "/home/user/musical-journey/video/.hyperframes/artifacts/snapshots/dadd9774-c470-498c-afe8-2a8568f04b90/frame-08-at-9.75s.png",
+          "time": 9.75,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795907356837,
+          "contentHash": "12098f53b12ca5872938465f87cc1e086cc5c68e64f5a553f243422f48bec901",
+          "revision": "9a94c2a8-8e54-49b3-b17d-b6d59bc9d648",
+          "inputFingerprint": "c210a400eb935982fc5097afed7c44c6b15bd50301659c9ffbef1eb8ff62d61d",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "c8fa5a3c-b61f-4ad8-90b0-4c599736fda4",
+      "completedAt": 1795907385906,
+      "output": "/home/user/musical-journey/video/musical-journey.mp4",
+      "status": "completed",
+      "revision": "9a94c2a8-8e54-49b3-b17d-b6d59bc9d648"
+    },
+    "retainedRevisions": [
+      "9a94c2a8-8e54-49b3-b17d-b6d59bc9d648"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}
