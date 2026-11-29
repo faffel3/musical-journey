@@ -1,0 +1,172 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: var(--accent, #ff5a3c);
+      overflow: hidden;
+    }
+    #title-grooves {
+      position: absolute;
+      left: 260px;
+      top: -160px;
+      width: 1400px;
+      height: 1400px;
+    }
+    #title-grooves-disc {
+      width: 1400px;
+      height: 1400px;
+    }
+    #title-grooves-disc circle {
+      fill: none;
+      stroke: var(--ground, #120e22);
+      stroke-opacity: 0.08;
+      stroke-width: 2;
+    }
+    #title-grooves-disc line {
+      stroke: var(--ground, #120e22);
+      stroke-opacity: 0.12;
+      stroke-width: 3;
+    }
+    #title-name {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 330px;
+      text-align: center;
+      font-family: "Playfair Display", serif;
+      font-weight: 700;
+      font-size: 184px;
+      line-height: 1;
+      letter-spacing: -0.02em;
+      color: var(--ground, #120e22);
+      white-space: nowrap;
+    }
+    #title-name span {
+      display: inline-block;
+      white-space: pre;
+    }
+    #title-wave {
+      position: absolute;
+      left: 410px;
+      top: 568px;
+      width: 1100px;
+      height: 60px;
+    }
+    #title-wave-svg {
+      width: 1100px;
+      height: 60px;
+      overflow: visible;
+    }
+    #title-wave-path {
+      fill: none;
+      stroke: var(--ground, #120e22);
+      stroke-width: 4;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    #title-tagline {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 676px;
+      text-align: center;
+      font-family: "Inter", sans-serif;
+      font-weight: 400;
+      font-size: 44px;
+      letter-spacing: 0.01em;
+      color: var(--ground, #120e22);
+    }
+    #title-tagline span {
+      display: inline-block;
+      margin: 0 0.12em;
+    }
+  </style>
+  <div
+    id="root"
+    data-composition-id="title"
+    data-width="1920"
+    data-height="1080"
+    data-composition-variables='[
+      {"id":"title","type":"string","label":"Title","default":"Musical Journey","maxLength":22},
+      {"id":"tagline","type":"string","label":"Tagline","default":"Press play. Go somewhere.","maxLength":40}
+    ]'
+  >
+    <div id="title-grooves" class="clip" data-start="0" data-duration="6" data-track-index="0" data-layout-ignore>
+      <svg id="title-grooves-disc" viewBox="0 0 1400 1400">
+          <circle cx="700" cy="700" r="160" />
+          <circle cx="700" cy="700" r="194" />
+          <circle cx="700" cy="700" r="228" />
+          <circle cx="700" cy="700" r="262" />
+          <circle cx="700" cy="700" r="296" />
+          <circle cx="700" cy="700" r="330" />
+          <circle cx="700" cy="700" r="364" />
+          <circle cx="700" cy="700" r="398" />
+          <circle cx="700" cy="700" r="432" />
+          <circle cx="700" cy="700" r="466" />
+          <circle cx="700" cy="700" r="500" />
+          <circle cx="700" cy="700" r="534" />
+          <circle cx="700" cy="700" r="568" />
+          <circle cx="700" cy="700" r="602" />
+          <circle cx="700" cy="700" r="636" />
+          <circle cx="700" cy="700" r="670" />
+          <line x1="700" y1="700" x2="700" y2="10" />
+      </svg>
+    </div>
+    <h1 id="title-name" class="clip" data-start="0" data-duration="6" data-track-index="1">Musical Journey</h1>
+    <div id="title-wave" class="clip" data-start="0" data-duration="6" data-track-index="2">
+      <svg id="title-wave-svg" viewBox="0 0 1100 60">
+        <path id="title-wave-path" d="M0,30.0 L4,30.0 L8,30.0 L12,30.1 L16,30.2 L20,30.2 L24,30.2 L28,30.0 L32,29.8 L36,29.4 L40,29.1 L44,28.9 L48,28.9 L52,29.2 L56,29.8 L60,30.6 L64,31.4 L68,32.1 L72,32.4 L76,32.3 L80,31.6 L84,30.5 L88,29.2 L92,27.9 L96,26.9 L100,26.5 L104,26.8 L108,27.7 L112,29.1 L116,30.7 L120,32.2 L124,33.3 L128,33.8 L132,33.5 L136,32.5 L140,31.1 L144,29.5 L148,28.2 L152,27.2 L156,26.9 L160,27.1 L164,27.9 L168,29.0 L172,30.2 L176,31.2 L180,31.9 L184,32.2 L188,32.1 L192,31.6 L196,30.9 L200,30.0 L204,29.1 L208,28.3 L212,27.8 L216,27.6 L220,27.9 L224,28.6 L228,29.8 L232,31.3 L236,32.8 L240,34.0 L244,34.7 L248,34.4 L252,33.0 L256,30.7 L260,27.8 L264,24.7 L268,22.3 L272,21.0 L276,21.5 L280,24.0 L284,28.0 L288,33.1 L292,38.2 L296,42.3 L300,44.2 L304,43.4 L308,39.8 L312,33.8 L316,26.6 L320,19.5 L324,14.1 L328,11.6 L332,12.6 L336,17.1 L340,24.3 L344,32.8 L348,40.9 L352,47.0 L356,49.8 L360,48.8 L364,44.2 L368,36.9 L372,28.5 L376,20.6 L380,14.9 L384,12.3 L388,13.2 L392,17.2 L396,23.4 L400,30.3 L404,36.6 L408,41.0 L412,43.0 L416,42.3 L420,39.5 L424,35.2 L428,30.5 L432,26.3 L436,23.4 L440,22.1 L444,22.4 L448,24.1 L452,26.6 L456,29.4 L460,31.9 L464,33.8 L468,34.9 L472,35.1 L476,34.4 L480,32.9 L484,30.9 L488,28.6 L492,26.3 L496,24.5 L500,23.6 L504,23.8 L508,25.4 L512,28.2 L516,31.9 L520,35.8 L524,39.3 L528,41.3 L532,41.2 L536,38.8 L540,34.0 L544,27.8 L548,21.1 L552,15.5 L556,12.2 L560,12.3 L564,16.0 L568,22.9 L572,31.9 L576,41.1 L580,48.7 L584,53.0 L588,53.0 L592,48.4 L596,39.9 L600,29.3 L604,18.6 L608,10.0 L612,5.3 L616,5.3 L620,10.1 L624,18.6 L628,29.1 L632,39.5 L636,47.7 L640,52.2 L644,52.2 L648,48.0 L652,40.7 L656,31.9 L660,23.5 L664,17.0 L668,13.5 L672,13.5 L676,16.5 L680,21.7 L684,27.8 L688,33.6 L692,37.8 L696,40.0 L700,40.1 L704,38.3 L708,35.2 L712,31.7 L716,28.5 L720,26.0 L724,24.7 L728,24.6 L732,25.4 L736,26.9 L740,28.8 L744,30.7 L748,32.3 L752,33.4 L756,34.0 L760,33.8 L764,33.0 L768,31.5 L772,29.6 L776,27.5 L780,25.7 L784,24.5 L788,24.3 L792,25.2 L796,27.3 L800,30.3 L804,33.5 L808,36.5 L812,38.5 L816,38.9 L820,37.5 L824,34.5 L828,30.3 L832,25.7 L836,21.7 L840,19.1 L844,18.6 L848,20.3 L852,24.0 L856,28.9 L860,34.2 L864,38.6 L868,41.3 L872,41.9 L876,40.1 L880,36.5 L884,31.7 L888,26.8 L892,22.7 L896,20.3 L900,19.8 L904,21.3 L908,24.3 L912,28.1 L916,31.9 L920,35.0 L924,36.8 L928,37.1 L932,36.0 L936,34.0 L940,31.5 L944,29.1 L948,27.3 L952,26.2 L956,26.1 L960,26.7 L964,27.8 L968,29.1 L972,30.3 L976,31.2 L980,31.7 L984,31.7 L988,31.5 L992,31.0 L996,30.4 L1000,30.0 L1004,29.6 L1008,29.4 L1012,29.3 L1016,29.4 L1020,29.6 L1024,29.8 L1028,30.0 L1032,30.2 L1036,30.3 L1040,30.4 L1044,30.4 L1048,30.3 L1052,30.2 L1056,30.0 L1060,29.9 L1064,29.8 L1068,29.7 L1072,29.8 L1076,29.8 L1080,29.9 L1084,30.0 L1088,30.0 L1092,30.0 L1096,30.0 L1100,30.0" />
+      </svg>
+    </div>
+    <p id="title-tagline" class="clip" data-start="0" data-duration="6" data-track-index="3">Press play. Go somewhere.</p>
+  </div>
+  <script>
+    (function () {
+      const vars = (window.__hyperframes && window.__hyperframes.getVariables && window.__hyperframes.getVariables()) || {};
+      const titleText = vars.title || "Musical Journey";
+      const taglineText = vars.tagline || "Press play. Go somewhere.";
+
+      // Split copy into letters / words (synchronously, before building the timeline).
+      const name = document.getElementById("title-name");
+      name.textContent = "";
+      Array.from(titleText).forEach((ch) => {
+        const s = document.createElement("span");
+        s.className = "title-letter";
+        s.textContent = ch;
+        name.appendChild(s);
+      });
+      const tag = document.getElementById("title-tagline");
+      tag.textContent = "";
+      taglineText.split(/\s+/).forEach((w) => {
+        const s = document.createElement("span");
+        s.className = "title-word";
+        s.textContent = w;
+        tag.appendChild(s);
+      });
+
+      const tl = gsap.timeline({ paused: true });
+
+      // The world behind turns slowly (about 4 degrees a second, constant speed).
+      tl.fromTo("#title-grooves-disc", { rotation: -12 }, { rotation: 12, duration: 6, ease: "none",
+        transformOrigin: "50% 50%" }, 0);
+
+      // Name: per letter, 0.07 s apart, blur + fade, no translate.
+      tl.fromTo(".title-letter", { opacity: 0, filter: "blur(10px)" },
+        { opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "power4.out", stagger: 0.07 }, 0.25);
+
+      // Waveform draws in under the name.
+      const p = document.getElementById("title-wave-path");
+      const len = p.getTotalLength();
+      tl.fromTo(p, { strokeDasharray: len, strokeDashoffset: len },
+        { strokeDashoffset: 0, duration: 1.2, ease: "power2.inOut" }, 1.05);
+
+      // Tagline: per word from faint to ink, no position change.
+      tl.fromTo(".title-word", { opacity: 0.12 },
+        { opacity: 1, duration: 0.25, ease: "power2.out", stagger: 0.09 }, 1.85);
+      tl.set({}, {}, 6);
+
+      window.__timelines["title"] = tl;
+    })();
+  </script>
+</template>
